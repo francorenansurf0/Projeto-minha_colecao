@@ -1,3 +1,7 @@
+Renan Camargo Franco 11261105398
+Yan Augusto Benedito de Paiva 11261105401
+Emerson Augusto Papa de Souza 11251100898
+
 PROJETO – MINHA COLEÇÃO DE ÁLBUNS
 
 1. Descrição do projeto
